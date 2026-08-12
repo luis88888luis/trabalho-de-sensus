@@ -1,0 +1,110 @@
+.open {
+    text-align: center;
+    width: 100%;
+    height: 60px;
+    background-color: #000000;
+}
+
+* {
+    margin: 0;
+
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+.nav-logo {
+    width: 20%;
+    vertical-align: middle;
+}
+
+.nav-logo img {
+    width: 66.81px;
+    height: 79.38px;
+}
+
+.nav-link {
+    font-size: 13px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.nav {
+    margin-right: 130px;
+    display: inline-block;
+    text-align: center;
+}
+
+.nav2 {
+    text-align: center;
+}
+
+.perfume {
+    text-align: center;
+    height: 30vh;
+
+}
+
+.perfume2 {
+    text-align: center;
+    height: 30vh;
+
+
+}
+
+.perfume3 {
+    text-align: center;
+    height: 30vh;
+
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+}
+
+.pro {
+    font-size: 70px;
+    text-align: center;
+    color: #aa0707;
+}
+
+.aura {
+    text-align: center;
+}
+
+.daniel {
+    text-align: center;
+}
+
+.amazing {
+    text-align: center;
+}
+
+.gold {
+    height: 30vh;
+}
+
+.grid img {
+    width: 50px;
+    width: 240px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #000000;
+    height: 152px;
+    color: #ffffff;
+
+    ul {
+        width: 80%;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+    }
+}
